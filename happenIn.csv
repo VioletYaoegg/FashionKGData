@@ -1,4 +1,4 @@
-:START_ID,:END_ID,:TYPE
+START_ID,END_ID,TYPE
 法国大革命,18世纪末,happenIn
 工业革命,18世纪末,happenIn
 第一次世界大战,20世纪,happenIn
@@ -9,21 +9,21 @@
 第二次世界大战,20世纪,happenIn
 孔雀革命,20世纪,happenIn
 中东战争,20世纪,happenIn
-孔雀革命,1967年,happenIn
+孔雀革命,20世纪60年代,happenIn
 孔雀革命,美国,happenIn
 孔雀革命,60年代末,happenIn
 摇摆伦敦,20世纪60年代,happenIn
 摇摆伦敦,伦敦,happenIn
-第一次世界大战,1914年,happenIn
+第一次世界大战,第一次世界大战期间,happenIn
 第一次世界大战,欧陆,happenIn
-中东战争,1973年,happenIn
+中东战争,20世纪70年代,happenIn
 伦敦时装周,伦敦,happenIn
-伦敦时装周,1987年,happenIn
+伦敦时装周,20世纪80年代,happenIn
 东京时装周,东京,happenIn
-东京时装周,1992年,happenIn
+东京时装周,20世纪90年代,happenIn
 东京秋冬时装展,东京,happenIn
-东京秋冬时装展,1994年,happenIn
-Who’s On Next设计大赛,2005年,happenIn
+东京秋冬时装展,20世纪90年代,happenIn
+Who’s On Next设计大赛,21世纪初,happenIn
 Who’s On Next设计大赛,意大利,happenIn
 米兰时装周,米兰,happenIn
 巴黎时装周,巴黎,happenIn
@@ -51,9 +51,9 @@ Elie Saab第一家时装屋开设,黎巴嫩,happenIn
 反犹事件,2011年,happenIn
 反种族运动,20世纪60年代,happenIn
 反越战示威,20世纪60年代,happenIn
-孔雀革命,1967年,happenIn
+孔雀革命,20世纪60年代,happenIn
 孔雀革命,美国,happenIn
-孔雀革命,60年代末,happenIn
+孔雀革命,20世纪60年代末,happenIn
 时装博览会,巴黎,happenIn
 时装博览会,米兰,happenIn
 工业革命,18世纪末,happenIn
@@ -64,7 +64,7 @@ Elie Saab第一家时装屋开设,黎巴嫩,happenIn
 摇摆伦敦,20世纪60年代,happenIn
 摇摆伦敦,伦敦,happenIn
 新样式运动,20世纪20年代,happenIn
-毕业时装秀,1994年,happenIn
+毕业时装秀,20世纪90年代,happenIn
 环保思潮,90年代中期,happenIn
 米兰时装周,米兰,happenIn
 纽约时装周,纽约,happenIn
